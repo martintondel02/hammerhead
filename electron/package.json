@@ -10,6 +10,6 @@
   "author": "martintondel02",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^44.9.1"
+    "electron": "^45.8.2"
   }
 }
